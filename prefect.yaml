@@ -1,5 +1,5 @@
 name: prefect-docker-pixi-tiled-srx
-prefect-version: 3.4.15
+prefect-version: 3.9.3
 
 build: null
 
